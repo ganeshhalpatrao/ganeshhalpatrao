@@ -1,12 +1,12 @@
-# 🚀 Hi, I'm Ganesh Halpatrao | Data Analytics Professional
+
+# 🚀 Hi, I'm Ganesh Halpatrao | Finance & Data Analytics
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=435&lines=Data+Analyst+%7C+Business+Intelligence;SQL+%7C+Python+%7C+Power+BI+Expert;Machine+Learning+Enthusiast;Transforming+Data+into+Insights)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=435&lines=Finance+%26+Data+Analytics;Equity+Research+%7C+Business+Intelligence;SQL+%7C+Python+%7C+Power+BI;Transforming+Data+into+Insights)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ganesh-halpatrao)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GaneshHalpatrao)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](your-portfolio-link)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ganeshhalpatrao)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ganeshhalpatrao001@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=GaneshHalpatrao&color=blue&style=flat-square&label=Profile+Views)
@@ -17,13 +17,31 @@
 
 ## 🎯 About Me
 
-I’m Ganesh, a passionate **Data Analyst** experienced in uncovering trends and building actionable insights using **Power BI, SQL, and Python**.  
-I love transforming raw data into compelling visualizations and predictive models that drive business value.
+I’m Ganesh, a **PGPM Finance candidate** with a background in Computer Science and an interest in **Finance, Equity Research, and Data Analytics**. I enjoy combining financial knowledge with analytical tools to understand business performance and generate meaningful insights.
 
-- 🔍 Currently: Building predictive models and interactive dashboards
-- 📈 Focus: Turning complex data into clear business insights
-- 🎓 Learning: Advanced ML algorithms, cloud analytics, and modern BI tools
+- 🔍 Currently: Pursuing PGPM in Finance at IBS Mumbai
+- 📈 Experience: Equity Research and Data Analytics
+- 🎓 Background: B.Sc. Computer Science
 - 🌍 Location: Mumbai, India
+
+---
+
+## 💼 Experience
+
+**Equity Research Intern | IndiaFirst Life Insurance**  
+*February 2026 – May 2026*
+
+- Analysed Tata Motors' financial statements, annual reports and financial ratios.
+- Conducted automobile industry research and peer benchmarking.
+- Evaluated earnings calls and prepared analytical reports.
+
+**Data Analyst Intern | ShapeAI**  
+*June 2021 – August 2021*
+
+- Performed data validation and exploratory data analysis.
+- Used Python and SQL for data analysis.
+- Worked on machine learning models and data visualizations.
+- Used Matplotlib and Seaborn for visualization.
 
 ---
 
@@ -31,18 +49,16 @@ I love transforming raw data into compelling visualizations and predictive model
 
 <div align="center">
 
-### 📊 Analytics & Visualization  
+### 📊 Analytics & Visualization
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
-### 💻 Programming & Databases  
+### 💻 Programming & Databases
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 📚 Libraries & Frameworks  
+### 📚 Libraries & Frameworks
 ![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
@@ -58,16 +74,12 @@ I love transforming raw data into compelling visualizations and predictive model
 
 | Project | Description | Tech Stack | Status |
 |---------|-------------|-----------|--------|
-| **[Credit Card Fraud Detection](https://github.com/ganeshhalpatrao/Credit-Card-Fraud-Detection)** | ML-powered system detecting fraudulent transactions with 99.2% accuracy | Python, Scikit-Learn, Pandas | ✅ Complete |
-| **[Customer Segmentation](https://github.com/ganeshhalpatrao/Customer-Segmentation)** | Clustering and profiling customers for smarter marketing and retention | Python, Scikit-Learn, Pandas, Matplotlib | ✅ Complete |
-| **[Walmart Sales Analysis](https://github.com/ganeshhalpatrao/Walmart_Sales_Analysis)** | Insightful sales trends, department/store analysis, and BI dashboards | Power BI, Python, Pandas | ✅ Complete |
-| **[Uber Data Analysis](https://github.com/ganeshhalpatrao/Uber_Data_Analysis)** | Analysis and visualization of ride data with actionable business insights | Python, Pandas, Seaborn | ✅ Complete |
-| **[Quiendent](https://github.com/ganeshhalpatrao/Quiendent)** | Full-stack e-commerce platform with user authentication, payment integration, and admin dashboard | Django, Python, MySQL, HTML/CSS, JavaScript | ✅ Complete |
+| **[Customer Segmentation](https://github.com/ganeshhalpatrao/Customer-Segmentation)** | Customer segmentation using clustering techniques such as K-Means and DBSCAN | Python, Scikit-Learn, Pandas, Matplotlib | ✅ Available |
+| **[Walmart Sales Analysis](https://github.com/ganeshhalpatrao/Walmart_Sales_Analysis)** | Exploratory analysis of Walmart sales data across stores and departments | Python, Pandas, NumPy, Matplotlib, Seaborn | ✅ Available |
+| **[Uber Data Analysis](https://github.com/ganeshhalpatrao/Uber_Data_Analysis)** | Exploratory analysis and visualization of Uber ride data | Python, Pandas, Seaborn | ✅ Available |
+| **[Credit Card Fraud Detection](https://github.com/ganeshhalpatrao/Credit-Card-Fraud-Detection)** | Credit card transaction analysis and fraud detection project | Python, Scikit-Learn, Pandas | 🔄 To be developed |
 
 </div>
-
-
-
 
 ---
 
@@ -86,21 +98,40 @@ I love transforming raw data into compelling visualizations and predictive model
 
 ## 🏆 Key Achievements
 
-- 📊 Built **15+ end-to-end analytics projects** with real business impact
-- 🎯 Achieved **99.2% accuracy** in fraud detection model
-- 📈 Improved customer retention by **23%** through segmentation analysis
-- 🏅 **Top performer** in Business Analytics coursework at IBS Mumbai
-- 💡 Created automated reporting solutions saving **10+ hours/week**
+- 📊 Completed projects in Customer Segmentation, Walmart Sales Analysis and Uber Data Analysis
+- 🎓 PGPM Finance candidate at IBS Mumbai
+- 🏅 Winner – Inter-IBS Football Tournament 2025
+- 🏐 Runner-up – Mumbai City District-Level Volleyball 2019
+- 📈 Equity Research Intern at IndiaFirst Life Insurance
 
 ---
 
 ## 🎓 Certifications & Learning
 
-- 📜 **Business Analytics Specialization** - IBS Mumbai
-- 🏆 **Microsoft Power BI Data Analyst Associate** *(In Progress)*
-- 📊 **Google Data Analytics Professional Certificate** *(Planned)*
-- 🐍 **Python for Data Science and Machine Learning**
+- 📜 **NISM-Series-V-A:** Mutual Fund Distributors Certification Examination (2026)
+- 📊 **Grant Thornton Bharat:** Financial Analytics Programme (2026)
+- 🐍 **BSE Institute:** Global Data Science Program (2024)
 
 ---
 
-## 📝 Latest Blog Posts & Articles
+## 📝 Areas of Interest
+
+- Equity Research
+- Financial Analysis
+- Business Analytics
+- Data Analytics
+- Business Intelligence
+- Financial Modelling
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ganesh-halpatrao)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/ganeshhalpatrao)
+
+**Interested in opportunities across Finance, Equity Research, Business Analytics and Data Analytics.**
+
+</div>
